@@ -1,0 +1,37 @@
+# Go
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.sum
+
+# Go workspace
+/vendor/
+
+# PHP
+/vendor/
+composer.lock
+.env
+.env.*
+!.env.example
+*.log
+/storage/logs/
+/bootstrap/cache/
+/public/hot
+/public/storage
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Build artifacts
+*.o
+*.a
